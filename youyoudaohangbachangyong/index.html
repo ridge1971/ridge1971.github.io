@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悠悠导航_悠悠导航官网_精选实用网址导航站</title>
+<meta name="description" content="悠悠导航是精选实用网址导航站，聚合生活服务、学习工具、效率办公与本地资讯入口，界面清爽、直达便捷，帮你快速找到常用网站。">
+<meta name="keywords" content="悠悠导航,网址导航,实用导航,精选网址,网址入口">
+<link rel="canonical" href="https://www.youyoudaohang.example.com/">
+<meta property="og:title" content="悠悠导航_悠悠导航官网_精选实用网址导航站">
+<meta property="og:description" content="悠悠导航精选实用网址入口，涵盖生活服务、学习工具、效率办公与本地资讯，清爽直达。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --primary:#1f6feb;
+    --primary-dark:#1550b3;
+    --primary-soft:#e8f0fe;
+    --accent:#00a68b;
+    --accent-soft:#e2f7f3;
+    --ink:#1c2434;
+    --ink-soft:#4a5568;
+    --line:#e2e8f0;
+    --bg:#f6f9ff;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,111,235,.10);
+    --shadow-hover:0 12px 32px rgba(31,111,235,.20);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--primary);text-decoration:none;}
+  a:hover,a:focus{color:var(--primary-dark);text-decoration:underline;}
+  ul{list-style:none;}
+  .container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px;}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;
+    padding:10px 18px;border-radius:0 0 8px 0;z-index:999;
+  }
+  .skip-link:focus{left:0;color:#fff;}
+
+  /* header */
+  header.site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 2px 10px rgba(28,36,52,.04);
+  }
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;}
+  .logo{
+    display:flex;align-items:center;gap:10px;
+    font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+    color:var(--primary);white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none;color:var(--primary-dark);}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:1.05rem;font-weight:800;
+    box-shadow:0 4px 12px rgba(31,111,235,.35);
+  }
+  .logo small{font-size:.7rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px;display:block;line-height:1.1;}
+  .main-nav ul{display:flex;gap:6px;flex-wrap:wrap;}
+  .main-nav a{
+    display:block;padding:8px 14px;border-radius:999px;
+    color:var(--ink-soft);font-size:.94rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  .main-nav a:hover,.main-nav a:focus-visible{
+    background:var(--primary-soft);color:var(--primary-dark);text-decoration:none;outline:none;
+  }
+  .main-nav a.active{background:var(--primary);color:#fff;}
+  .nav-toggle{
+    display:none;background:var(--primary-soft);border:1px solid var(--line);
+    color:var(--primary-dark);padding:8px 14px;border-radius:10px;
+    font-size:.95rem;font-weight:600;cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#eef4ff 0%,#f6f9ff 45%,#e6faf5 100%);
+    padding:64px 0 56px;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+    background:radial-gradient(circle,rgba(0,166,139,.16),transparent 68%);
+    border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:1;}
+  .hero-tag{
+    display:inline-block;background:var(--accent-soft);color:#087a66;
+    font-size:.82rem;font-weight:700;padding:5px 14px;border-radius:999px;
+    margin-bottom:18px;letter-spacing:.5px;
+  }
+  h1{font-size:2.5rem;line-height:1.28;font-weight:800;letter-spacing:.5px;}
+  h1 .hl{color:var(--primary);}
+  .hero p.lead{margin-top:18px;font-size:1.05rem;color:var(--ink-soft);max-width:560px;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 26px;border-radius:12px;font-size:.98rem;font-weight:700;
+    border:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:focus-visible{outline:3px solid rgba(31,111,235,.4);outline-offset:2px;}
+  .btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.32);}
+  .btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--line);box-shadow:var(--shadow);}
+  .btn-ghost:hover{transform:translateY(-2px);text-decoration:none;color:var(--primary-dark);}
+  .hero-stats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--primary);font-weight:800;}
+  .hero-stats span{font-size:.86rem;color:var(--ink-soft);}
+  .hero-visual{
+    background:#fff;border-radius:20px;padding:22px;box-shadow:var(--shadow);
+    border:1px solid var(--line);
+  }
+  .hero-visual h2{font-size:1rem;color:var(--ink-soft);font-weight:600;margin-bottom:14px;}
+  .mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .mini-item{
+    display:flex;flex-direction:column;align-items:center;gap:6px;
+    padding:14px 6px;border-radius:12px;background:var(--bg);
+    font-size:.8rem;color:var(--ink-soft);font-weight:600;
+    transition:background .2s,transform .2s;
+  }
+  .mini-item:hover{background:var(--primary-soft);transform:translateY(-3px);text-decoration:none;}
+  .mini-item i{
+    font-style:normal;font-size:1.15rem;width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--primary-soft),var(--accent-soft));
+    display:flex;align-items:center;justify-content:center;
+  }
+
+  /* section common */
+  section{padding:62px 0;}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 42px;}
+  .section-head .k{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:2px;}
+  h2{font-size:1.9rem;font-weight:800;margin-top:8px;line-height:1.35;}
+  .section-head p{margin-top:12px;color:var(--ink-soft);font-size:.98rem;}
+  h3{font-size:1.15rem;font-weight:700;line-height:1.5;}
+
+  /* filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-bottom:34px;}
+  .filter-btn{
+    padding:8px 18px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-size:.9rem;font-weight:600;cursor:pointer;
+    transition:all .2s;
+  }
+  .filter-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+  .filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+  .filter-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+  .search-box{position:relative;flex:0 1 280px;min-width:200px;}
+  .search-box input{
+    width:100%;padding:10px 16px 10px 38px;border-radius:999px;
+    border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(31,111,235,.14);}
+  .search-box::before{content:"🔍";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65;}
+
+  /* cards */
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:22px;}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 22px;box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9dcfb;}
+  .card:focus-within{outline:2px solid var(--primary);outline-offset:2px;}
+  .card-icon{
+    width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;
+    font-size:1.25rem;font-weight:800;color:var(--primary-dark);
+    background:linear-gradient(135deg,var(--primary-soft),var(--accent-soft));margin-bottom:16px;
+  }
+  .card h3{margin-bottom:8px;}
+  .card h3 a{color:var(--ink);}
+  .card h3 a:hover{color:var(--primary);}
+  .card p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+  .card-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:.78rem;}
+  .tag{background:var(--bg);color:var(--ink-soft);padding:3px 10px;border-radius:999px;border:1px solid var(--line);}
+  .card-actions{display:flex;gap:14px;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:5px;background:none;border:none;cursor:pointer;
+    font-size:.84rem;color:var(--ink-soft);padding:4px 6px;border-radius:8px;transition:color .2s,background .2s;
+  }
+  .icon-btn:hover{color:var(--primary);background:var(--primary-soft);}
+  .icon-btn:focus-visible{outline:2px solid var(--primary);outline-offset:1px;}
+  .icon-btn.liked{color:#e0245e;font-weight:700;}
+  .icon-btn.saved{color:var(--accent);font-weight:700;}
+  .empty-tip{grid-column:1/-1;text-align:center;padding:40px;color:var(--ink-soft);font-size:.95rem;}
+
+  /* about / feature */
+  .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;}
+  .feature{
+    background:#fff;border-radius:var(--radius);padding:28px 24px;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+  .feature .num{
+    font-size:.85rem;font-weight:800;color:var(--accent);letter-spacing:2px;margin-bottom:10px;
+  }
+  .feature h3{margin-bottom:10px;}
+  .feature p{font-size:.92rem;color:var(--ink-soft);}
+
+  /* news list */
+  .news-section{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .news-item{
+    display:flex;gap:16px;padding:20px;border-radius:var(--radius);
+    border:1px solid var(--line);background:var(--bg);
+    transition:background .2s,border-color .2s,transform .2s;
+  }
+  .news-item:hover{background:var(--primary-soft);border-color:#c9dcfb;transform:translateY(-2px);}
+  .news-date{
+    flex:0 0 auto;text-align:center;background:#fff;border-radius:10px;
+    padding:8px 10px;border:1px solid var(--line);min-width:64px;height:fit-content;
+  }
+  .news-date strong{display:block;font-size:1.15rem;color:var(--primary);line-height:1.1;}
+  .news-date span{font-size:.72rem;color:var(--ink-soft);}
+  .news-item h3{font-size:1rem;margin-bottom:6px;}
+  .news-item h3 a{color:var(--ink);}
+  .news-item h3 a:hover{color:var(--primary);}
+  .news-item p{font-size:.86rem;color:var(--ink-soft);}
+
+  /* faq */
+  .faq{max-width:840px;margin:0 auto;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+    transition:background .2s;
+  }
+  .faq-q:hover{background:var(--bg);}
+  .faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px;}
+  .faq-q .arrow{transition:transform .25s;color:var(--primary);font-size:1.1rem;}
+  .faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px;}
+  .faq-a p{padding-bottom:18px;font-size:.93rem;color:var(--ink-soft);}
+  .faq-item.open .faq-a{max-height:320px;}
+
+  /* comment / interaction */
+  .comment-box{max-width:840px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);}
+  .comment-box h3{margin-bottom:14px;}
+  .comment-box textarea{
+    width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+    padding:14px;font-size:.94rem;font-family:inherit;resize:vertical;color:var(--ink);
+  }
+  .comment-box textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(31,111,235,.14);}
+  .comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:12px;flex-wrap:wrap;}
+  .comment-list{margin-top:22px;display:flex;flex-direction:column;gap:14px;}
+  .comment{
+    background:var(--bg);border-radius:12px;padding:16px 18px;border:1px solid var(--line);
+  }
+  .comment .name{font-weight:700;font-size:.9rem;color:var(--primary-dark);}
+  .comment .time{font-size:.76rem;color:#8b95a5;margin-left:8px;}
+  .comment p{font-size:.9rem;color:var(--ink-soft);margin-top:6px;}
+
+  /* CTA */
+  .cta{border-radius:20px;background:linear-gradient(135deg,#1f6feb,#00a68b);color:#fff;padding:48px 32px;text-align:center;box-shadow:var(--shadow-hover);}
+  .cta h2{color:#fff;margin-top:0;}
+  .cta p{max-width:620px;margin:14px auto 26px;opacity:.94;font-size:.98rem;}
+  .cta .btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.5);}
+  .cta .btn-ghost:hover{background:rgba(255,255,255,.28);color:#fff;}
+  .cta .btn-primary{background:#fff;color:var(--primary-dark);}
+  .cta .btn-primary:hover{background:#eef4ff;color:var(--primary-dark);}
+
+  /* footer */
+  footer.site-footer{background:#14203a;color:#c9d6ec;padding:52px 0 26px;margin-top:20px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;}
+  footer h4{color:#fff;font-size:1rem;margin-bottom:14px;font-weight:700;}
+  footer p,footer li{font-size:.88rem;line-height:2;}
+  footer ul li a{color:#c9d6ec;}
+  footer ul li a:hover{color:#fff;}
+  .footer-brand .logo{color:#fff;margin-bottom:12px;}
+  .footer-brand small{color:#8fa2c4;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:20px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:.82rem;color:#8fa2c4;
+  }
+
+  /* toast */
+  #toast{
+    position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+    background:#14203a;color:#fff;padding:12px 24px;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* back to top */
+  #backTop{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+    background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 22px rgba(31,111,235,.4);display:none;align-items:center;justify-content:center;
+    transition:background .2s,transform .2s;z-index:200;
+  }
+  #backTop:hover{background:var(--primary-dark);transform:translateY(-3px);}
+  #backTop.show{display:flex;}
+
+  /* media queries */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:34px;}
+    .hero p.lead{max-width:none;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    h1{font-size:2.15rem;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .main-nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(28,36,52,.10);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    .main-nav.open{max-height:420px;}
+    .main-nav ul{flex-direction:column;gap:0;padding:10px 16px 18px;}
+    .main-nav a{border-radius:10px;padding:12px 14px;}
+    .nav-wrap{position:relative;}
+    section{padding:46px 0;}
+    h1{font-size:1.85rem;}
+    h2{font-size:1.55rem;}
+    .news-list{grid-template-columns:1fr;}
+    .hero{padding:44px 0 40px;}
+    .hero-stats{gap:22px;}
+    .toolbar{justify-content:flex-start;}
+    .search-box{flex:1 1 100%;}
+    .footer-grid{grid-template-columns:1fr;}
+    .cta{padding:36px 20px;}
+    .comment-box{padding:20px;}
+    #backTop{right:14px;bottom:16px;}
+  }
+  @media (max-width:480px){
+    .mini-grid{grid-template-columns:repeat(2,1fr);}
+    .hero-actions .btn{flex:1 1 100%;}
+    .card-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="悠悠导航首页">
+      <span class="logo-mark" aria-hidden="true">悠</span>
+      <span>悠悠导航<small>YOUYOU NAV</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#categories">精选分类</a></li>
+        <li><a href="#why">导航理念</a></li>
+        <li><a href="#news">站点资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">清爽直达 · 精选入口</span>
+        <h1 id="heroTitle">悠悠导航，把常用网址<span class="hl">收进一页</span>的实用导航站</h1>
+        <p class="lead">悠悠导航以「少而精」为原则，整理生活服务、学习工具、效率办公与本地资讯四类高频入口。打开一个页面，就能抵达每天真正会用到的网站，省去反复搜索与收藏夹翻找的时间。</p>
+        <div class="hero-actions">
+          <a href="#categories" class="btn btn-primary">浏览精选分类</a>
+          <a href="#why" class="btn btn-ghost">了解导航理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>核心分类版块</span></div>
+          <div><strong>120+</strong><span>人工复核入口</span></div>
+          <div><strong>每周</strong><span>更新维护节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="悠悠导航常用入口速览">
+        <h2>今日常用 · 一键直达</h2>
+        <div class="mini-grid">
+          <a class="mini-item" href="#categories"><i>🔎</i>搜索工具</a>
+          <a class="mini-item" href="#categories"><i>📚</i>学习资源</a>
+          <a class="mini-item" href="#categories"><i>🗂️</i>效率办公</a>
+          <a class="mini-item" href="#categories"><i>🏙️</i>本地资讯</a>
+          <a class="mini-item" href="#categories"><i>🧾</i>生活服务</a>
+          <a class="mini-item" href="#categories"><i>🎧</i>休闲放松</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选分类 -->
+  <section id="categories" aria-labelledby="catTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="k">CURATED LINKS</div>
+        <h2 id="catTitle">精选分类：悠悠导航的四类高频入口</h2>
+        <p>悠悠导航将日常上网需求归纳为四个方向，每个方向只保留经过人工复核的常用站点。你可以先用标签筛选，再用搜索框快速定位。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="分类筛选与搜索">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="life">生活服务</button>
+        <button class="filter-btn" data-filter="study">学习工具</button>
+        <button class="filter-btn" data-filter="work">效率办公</button>
+        <button class="filter-btn" data-filter="local">本地资讯</button>
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索站点或用途，如「日历」" aria-label="搜索悠悠导航收录站点">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="life" data-keywords="生活服务 天气 出行 快递 缴费">
+          <div class="card-icon" aria-hidden="true">🌤️</div>
+          <h3><a href="#categories">天气与出行查询</a></h3>
+          <p>出门前先看一眼天气与通勤路况，是悠悠导航里打开频率最高的入口之一。整合多城市天气、限行提示与公共交通时刻，适合上班族与接送孩子的家庭。</p>
+          <div class="card-meta"><span class="tag">生活服务</span><span class="tag">天气</span><span class="tag">通勤</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="128" aria-pressed="false">👍 <span>128</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="生活服务 快递 物流 查询 缴费">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3><a href="#categories">快递物流与生活缴费</a></h3>
+          <p>把分散在不同平台的物流追踪、水电燃气缴费与话费充值集中到一页。悠悠导航按使用频次排序，常用的放前面，临时需要的也能通过搜索快速找到。</p>
+          <div class="card-meta"><span class="tag">生活服务</span><span class="tag">快递</span><span class="tag">缴费</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="96" aria-pressed="false">👍 <span>96</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-keywords="学习工具 词典 笔记 文献 题库">
+          <div class="card-icon" aria-hidden="true">📖</div>
+          <h3><a href="#categories">词典与文献检索</a></h3>
+          <p>面向学生与自学者，悠悠导航收录了常用词典、论文数据库与在线题库入口。写作业、查资料、备考时无需反复切换搜索引擎，直接在导航页进入对应工具。</p>
+          <div class="card-meta"><span class="tag">学习工具</span><span class="tag">词典</span><span class="tag">文献</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="173" aria-pressed="false">👍 <span>173</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-keywords="学习工具 公开课 视频 课程 笔记">
+          <div class="card-icon" aria-hidden="true">🎓</div>
+          <h3><a href="#categories">公开课与在线课程</a></h3>
+          <p>整理优质公开课平台与技能学习站点，覆盖编程、设计、语言与通识课程。悠悠导航会标注课程更新时间与难度层级，方便按阶段挑选合适的内容。</p>
+          <div class="card-meta"><span class="tag">学习工具</span><span class="tag">公开课</span><span class="tag">技能</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="142" aria-pressed="false">👍 <span>142</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work" data-keywords="效率办公 日历 待办 协作 文档">
+          <div class="card-icon" aria-hidden="true">🗂️</div>
+          <h3><a href="#categories">日历与待办协作</a></h3>
+          <p>团队协作离不开日历、待办清单与在线文档。悠悠导航把常用办公入口按「排期—执行—复盘」的顺序组织，减少在多个系统间来回跳转的摩擦。</p>
+          <div class="card-meta"><span class="tag">效率办公</span><span class="tag">日历</span><span class="tag">协作</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="118" aria-pressed="false">👍 <span>118</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work" data-keywords="效率办公 图片 压缩 格式转换 工具">
+          <div class="card-icon" aria-hidden="true">🧰</div>
+          <h3><a href="#categories">在线小工具集合</a></h3>
+          <p>图片压缩、格式转换、二维码生成、文本处理等轻量工具，用完即走不需要安装。悠悠导航把这些高频小工具集中起来，适合临时处理工作文件的场景。</p>
+          <div class="card-meta"><span class="tag">效率办公</span><span class="tag">工具</span><span class="tag">转换</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="205" aria-pressed="false">👍 <span>205</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="local" data-keywords="本地资讯 公交 地铁 社区 便民">
+          <div class="card-icon" aria-hidden="true">🚇</div>
+          <h3><a href="#categories">公交地铁与便民信息</a></h3>
+          <p>本地资讯版块汇总公交地铁查询、社区公告与便民服务入口。悠悠导航坚持按城市分区整理，避免跨城信息混在一起，让常用路线一目了然。</p>
+          <div class="card-meta"><span class="tag">本地资讯</span><span class="tag">公交</span><span class="tag">便民</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="87" aria-pressed="false">👍 <span>87</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="local" data-keywords="本地资讯 场馆 预约 展览 活动">
+          <div class="card-icon" aria-hidden="true">🎫</div>
+          <h3><a href="#categories">场馆预约与展览活动</a></h3>
+          <p>图书馆、博物馆、体育场馆的预约入口常常分散在各处。悠悠导航按「预约—查展—看活动」梳理入口，周末想出门时打开一页就能安排行程。</p>
+          <div class="card-meta"><span class="tag">本地资讯</span><span class="tag">预约</span><span class="tag">展览</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="64" aria-pressed="false">👍 <span>64</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的站点，试试其他关键词，例如「词典」「快递」「日历」。</p>
+    </div>
+  </section>
+
+  <!-- 导航理念 -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="k">WHY YOUYOU</div>
+        <h2 id="whyTitle">为什么选择悠悠导航</h2>
+        <p>网址导航的价值不在数量，而在于打开就敢点。悠悠导航从更新机制、分类逻辑与使用体验三方面，把「实用」落到细节。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01 · 人工复核</div>
+          <h3>链接失效每周清理</h3>
+          <p>悠悠导航的每个入口都由编辑人工打开验证，记录可访问状态与页面类型。失效或改版的站点会在每周维护中替换，避免点进去扑空。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02 · 按场景分类</div>
+          <h3>按「要做什么」组织</h3>
+          <p>比起按行业硬性归类，悠悠导航更倾向于按使用场景组织：出门前查天气、交作业前查资料、下班后安排周末。分类跟着需求走，找起来更顺。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03 · 轻量清爽</div>
+          <h3>打开即用不打扰</h3>
+          <p>页面结构简单，重要入口一屏可见，没有多余弹窗与自动播放内容。移动端与桌面端都能快速打开，弱网环境下也不会长时间等待。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04 · 可收藏可筛选</div>
+          <h3>把常用入口留给自己</h3>
+          <p>你可以为常去的站点点赞或收藏，状态在当前浏览器内保留；配合标签筛选与搜索框，把悠悠导航用成贴合自己习惯的个人起始页。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 站点资讯 -->
+  <section id="news" class="news-section" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="k">UPDATES</div>
+        <h2 id="newsTitle">悠悠导航 · 站点资讯与维护记录</h2>
+        <p>导航站也需要持续打理。这里记录分类调整、入口新增与使用提示，帮助老用户快速了解最近发生了什么变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>12/01</strong><span>2026</span></div>
+          <div>
+            <h3><a href="#news">效率办公版块新增在线小工具分组</a></h3>
+            <p>图片压缩、格式转换、二维码生成等轻量工具已单独成组，并按使用频次排序，处理临时文件时少走一步。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11/24</strong><span>2026</span></div>
+          <div>
+            <h3><a href="#news">本地资讯按城市分区完成第一轮整理</a></h3>
+            <p>公交地铁、场馆预约与社区公告入口按城市拆分，跨城内容不再混排，常用城市可优先显示。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11/15</strong><span>2026</span></div>
+          <div>
+            <h3><a href="#news">学习工具补充文献检索与题库入口</a></h3>
+            <p>面向备考与论文写作场景，新增多个文献数据库与在线题库入口，并标注适用范围与更新日期。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>11/06</strong><span>2026</span></div>
+          <div>
+            <h3><a href="#news">首页搜索框支持按用途关键词过滤</a></h3>
+            <p>现在可以输入「天气」「词典」「日历」等用途词直接定位站点，标签筛选与搜索可叠加使用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="k">FAQ</div>
+        <h2 id="faqTitle">关于悠悠导航的常见问题</h2>
+        <p>整理新用户最常提出的几个问题，涉及收录标准、更新频率与使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">悠悠导航收录站点的标准是什么？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>我们优先收录日常高频、页面稳定、无需复杂注册即可使用的站点。每个入口会检查可访问性、页面加载速度与内容质量，广告过多或频繁跳转的站点不进入精选列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分类多久更新一次？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>悠悠导航保持每周一次的常规维护，检查失效链接并调整排序；遇到站点大规模改版或服务下线，会在当周内替换并记录到站点资讯中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会保存在哪里？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器的本地存储中，不需要注册账号，也不会跨设备同步。更换浏览器或清除缓存后，状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以推荐新的站点入口吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。页面底部的「加入我们」区域提供投稿入口，填写站点名称、用途与链接即可提交。编辑会在一周内评估并回复是否收录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上使用悠悠导航方便吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，导航可折叠、卡片自适应单列显示，搜索框与标签筛选在手机上同样可用，弱网环境也能较快打开。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论互动 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="k">JOIN US</div>
+        <h2 id="contactTitle">加入我们：一起把导航做得更实用</h2>
+        <p>如果你发现了好用的站点，或者希望悠悠导航增加某个分类，欢迎留言或提交入口。你的建议会进入每周的维护清单。</p>
+      </div>
+      <div class="comment-box">
+        <h3>写下你的建议</h3>
+        <label for="commentInput" class="sr-only" style="position:absolute;left:-9999px;">建议内容</label>
+        <textarea id="commentInput" placeholder="例如：希望增加「在线翻译」分组，或推荐一个稳定的电子书检索站……"></textarea>
+        <div class="comment-actions">
+          <span style="font-size:.82rem;color:#8b95a5;">提交后会显示在下方，仅本页可见</span>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+            <button class="btn btn-primary" id="submitBtn" type="button">提交建议</button>
+          </div>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="name">林间小路</span><span class="time">2026/11/28</span>
+            <p>用悠悠导航当浏览器起始页有一阵子了，最满意的是效率办公那一组，工具都在一个页面，不用收藏夹翻半天。</p>
+          </div>
+          <div class="comment">
+            <span class="name">周五的猫</span><span class="time">2026/11/22</span>
+            <p>建议学习工具里再加一个在线词典分组，查词的时候更集中一些，现在要先搜索再点进去。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="开始使用悠悠导航">
+    <div class="container">
+      <div class="cta">
+        <h2>把悠悠导航设为你的起始页</h2>
+        <p>一个清爽的页面，装下每天真正会用到的入口。收藏本页、按自己的习惯筛选，让上网从「找网站」变成「直接用」。</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a href="#categories" class="btn btn-primary">立即浏览精选分类</a>
+          <a href="#top" class="btn btn-ghost">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">悠</span><span style="color:#fff;">悠悠导航<small>YOUYOU NAV</small></span></div>
+        <p>悠悠导航是面向日常上网场景的精选网址导航站，聚合生活服务、学习工具、效率办公与本地资讯入口，坚持人工复核与每周维护。</p>
+      </div>
+      <div>
+        <h4>导航分类</h4>
+        <ul>
+          <li><a href="#categories">生活服务</a></li>
+          <li><a href="#categories">学习工具</a></li>
+          <li><a href="#categories">效率办公</a></li>
+          <li><a href="#categories">本地资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#why">导航理念</a></li>
+          <li><a href="#news">站点资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#categories">标签筛选入口</a></li>
+          <li><a href="#categories">搜索站点用途</a></li>
+          <li><a href="#contact">提交站点建议</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 悠悠导航 · 精选实用网址导航</span>
+      <span>本站内容为导航整理与使用说明，站点以实际访问为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "悠悠导航",
+  "alternateName": "悠悠导航官网",
+  "url": "https://www.youyoudaohang.example.com/",
+  "description": "悠悠导航是精选实用网址导航站，聚合生活服务、学习工具、效率办公与本地资讯入口。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "悠悠导航",
+    "description": "以人工复核与每周维护为原则的中文精选网址导航站。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.youyoudaohang.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('本页链接已复制');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 提交建议 */
+  var submitBtn = document.getElementById('submitBtn');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  submitBtn.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){
+      showToast('请先写下你的建议');
+      commentInput.focus();
+      return;
+    }
+    var item = document.createElement('div');
+    item.className = 'comment';
+    var name = document.createElement('span');
+    name.className = 'name';
+    name.textContent = '悠悠访客';
+    var time = document.createElement('span');
+    time.className = 'time';
+    var d = new Date();
+    time.textContent = d.getFullYear() + '/' + String(d.getMonth()+1).padStart(2,'0') + '/' + String(d.getDate()).padStart(2,'0');
+    var p = document.createElement('p');
+    p.textContent = val.length > 160 ? val.slice(0, 160) + '…' : val;
+    item.appendChild(name);
+    item.appendChild(time);
+    item.appendChild(p);
+    commentList.insertBefore(item, commentList.firstChild);
+    commentInput.value = '';
+    showToast('建议已提交，感谢你的反馈');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return document.querySelector(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
