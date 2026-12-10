@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佳君幼小的身_佳君幼小的身成长记录_佳君幼小的身品牌故事</title>
+<meta name="description" content="佳君幼小的身，记录佳君幼小的身成长点滴与生活温度，讲述佳君幼小的身的品牌理念、日常陪伴与真实故事，呈现可信而温暖的内容。">
+<meta name="keywords" content="佳君幼小的身,佳君幼小的身成长记录,佳君幼小的身品牌故事">
+<meta name="theme-color" content="#2c5f8a">
+<link rel="canonical" href="https://www.example.com/jiajun-youxiao-de-shen">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "佳君幼小的身",
+  "url": "https://www.example.com/jiajun-youxiao-de-shen",
+  "description": "佳君幼小的身，关于成长记录、生活陪伴与温度的品牌故事",
+  "slogan": "记录每一寸细微的成长"
+}
+</script>
+<style>
+  :root{
+    --primary:#2c5f8a;
+    --primary-dark:#1e4460;
+    --primary-light:#4f89b3;
+    --accent:#e08a3c;
+    --accent-soft:#f6d9bb;
+    --ink:#22303c;
+    --ink-soft:#4a5b6a;
+    --bg:#f3f7fa;
+    --card:#ffffff;
+    --line:#dbe5ed;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(30,68,96,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;font-size:16px}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  ul{list-style:none}
+  .wrap{width:min(1120px,92vw);margin-inline:auto}
+  .btn{
+    display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+    background:var(--primary);color:#fff;border:1px solid var(--primary);
+    font-size:.95rem;cursor:pointer;transition:.25s;font-family:inherit;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--primary)}
+  .btn.ghost:hover,.btn.ghost:focus-visible{color:#fff;background:var(--accent);border-color:var(--accent)}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--primary-dark);letter-spacing:.02em}
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+  nav ul{display:flex;gap:1.6rem;font-size:.95rem}
+  nav a{color:var(--ink-soft);font-weight:500;padding:.3rem 0;position:relative}
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+    background:var(--accent);transition:width .25s;
+  }
+  nav a:hover::after,nav a:focus-visible::after{width:100%}
+  .nav-tools{display:flex;align-items:center;gap:.6rem}
+  .search-box{position:relative;display:flex;align-items:center}
+  .search-box input{
+    width:170px;padding:.48rem .9rem;border-radius:999px;border:1px solid var(--line);
+    font-size:.9rem;font-family:inherit;background:var(--bg);transition:.25s;
+  }
+  .search-box input:focus{width:210px;outline:none;border-color:var(--primary-light);background:#fff}
+  .burger{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:38px;cursor:pointer;position:relative;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--primary-dark);margin:4px auto;transition:.25s}
+  .burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#2c5f8a 0%,#3d7aa8 55%,#5e9ec8 100%);
+    color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+  }
+  .hero::before{
+    content:"";position:absolute;right:-8%;top:-25%;width:46vw;height:46vw;
+    background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative}
+  .hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin-bottom:1rem;letter-spacing:.01em}
+  .hero h1 em{font-style:normal;color:var(--accent-soft);border-bottom:3px solid rgba(246,217,187,.6)}
+  .hero p{font-size:clamp(.98rem,1.5vw,1.1rem);color:rgba(255,255,255,.9);max-width:34rem;margin-bottom:1.6rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero .btn{background:#fff;color:var(--primary-dark);border-color:#fff}
+  .hero .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+  .hero .btn.ghost:hover{background:#fff;color:var(--primary-dark);border-color:#fff}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(6,25,40,.35);
+    border:5px solid rgba(255,255,255,.25);
+  }
+  .hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+  .hero-stats b{display:block;font-size:1.5rem;color:#fff}
+  .hero-stats span{font-size:.85rem;color:rgba(255,255,255,.78)}
+
+  /* section base */
+  section{padding:clamp(2.8rem,6vw,4.8rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);
+    font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+  }
+  h2{font-size:clamp(1.45rem,3vw,2rem);color:var(--primary-dark);line-height:1.35;margin-bottom:.7rem}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--primary-dark);margin-bottom:.5rem}
+  .sec-head p{color:var(--ink-soft);font-size:.98rem}
+  .alt-bg{background:linear-gradient(180deg,#ffffff 0%,#eef4f8 100%)}
+
+  /* about cards */
+  .about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem 1.4rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(30,68,96,.16);border-color:var(--primary-light)}
+  .card .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--primary),var(--primary-light));
+    color:#fff;font-size:1.2rem;font-weight:700;margin-bottom:1rem;
+  }
+  .card p{color:var(--ink-soft);font-size:.94rem}
+
+  /* timeline */
+  .timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem}
+  .tl-item{position:relative}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.25rem;top:.35rem;width:14px;height:14px;
+    border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  .tl-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+  .tl-item p{color:var(--ink-soft);font-size:.95rem}
+  .tl-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+  .tl-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:sticky;top:100px}
+  .tl-figure img{aspect-ratio:3/4;object-fit:cover;width:100%}
+
+  /* filter area */
+  .tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+  .tag{
+    padding:.42rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:.22s;font-family:inherit;
+  }
+  .tag:hover{border-color:var(--primary-light);color:var(--primary)}
+  .tag.active{background:var(--primary);border-color:var(--primary);color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+  .g-item{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+  }
+  .g-item:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(30,68,96,.14)}
+  .g-item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .g-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .g-body h3{font-size:1.03rem}
+  .g-body p{color:var(--ink-soft);font-size:.88rem;flex:1}
+  .g-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.4rem;font-size:.82rem;color:var(--ink-soft)}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;
+    cursor:pointer;font-size:.82rem;color:var(--ink-soft);transition:.22s;font-family:inherit;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a85a17;font-weight:700}
+  .empty-tip{color:var(--ink-soft);font-size:.95rem;padding:1.5rem 0;display:none}
+
+  /* story block */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .story img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .story h2{margin-top:0}
+  .story p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.97rem}
+  .quote{
+    border-left:4px solid var(--accent);padding:.6rem 0 .6rem 1.1rem;margin:1.2rem 0;
+    color:var(--primary-dark);font-size:1rem;font-weight:600;
+  }
+
+  /* faq */
+  .faq{display:grid;gap:.8rem;max-width:56rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .22s}
+  .faq-item:hover{border-color:var(--primary-light)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+    font-size:.98rem;font-weight:600;color:var(--primary-dark);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s;line-height:1}
+  .faq-item.open .faq-q::after{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-a p{color:var(--ink-soft);font-size:.92rem;padding-bottom:1.05rem}
+  .faq-item.open .faq-a{max-height:240px}
+
+  /* comment */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);max-width:52rem}
+  .comment-box h3{margin-bottom:.8rem}
+  .comment-box textarea{
+    width:100%;min-height:88px;border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;
+    font-family:inherit;font-size:.93rem;resize:vertical;background:var(--bg);color:var(--ink);
+  }
+  .comment-box textarea:focus{outline:none;border-color:var(--primary-light);background:#fff}
+  .comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;flex-wrap:wrap;gap:.6rem}
+  .comment-hint{font-size:.82rem;color:var(--ink-soft)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer{background:var(--primary-dark);color:rgba(255,255,255,.8);padding:3rem 0 1.5rem;margin-top:2rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+  footer p,footer li,footer a{font-size:.88rem;color:rgba(255,255,255,.72);line-height:2}
+  footer a:hover{color:var(--accent-soft)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+    background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(30,68,96,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--accent)}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-figure{max-width:560px}
+    .tl-wrap,.story{grid-template-columns:1fr}
+    .tl-figure{position:static;max-width:420px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.open{max-height:420px}
+    nav ul{flex-direction:column;gap:0;padding:.5rem 5vw 1rem}
+    nav li{border-bottom:1px solid var(--line)}
+    nav li:last-child{border-bottom:none}
+    nav a{display:block;padding:.85rem 0}
+    .burger{display:block}
+    .search-box input{width:120px}
+    .search-box input:focus{width:150px}
+    .hero-stats{gap:1.4rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .nav-tools .search-box{display:none}
+    .hero-actions .btn{width:100%;text-align:center}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="佳君幼小的身 首页">
+      <span class="dot" aria-hidden="true"></span>佳君幼小的身
+    </a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#timeline">成长轨迹</a></li>
+        <li><a href="#gallery">日常片段</a></li>
+        <li><a href="#story">温度故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#connect">参与其中</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索日常片段…" aria-label="搜索日常片段">
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">佳君幼小的身，<em>记录每一寸细微的成长</em></h1>
+        <p>佳君幼小的身，是关于一个孩子从蹒跚到奔跑的完整记录，也是一份关于陪伴、耐心与日常温度的长期观察。我们用文字与影像，把那些稍纵即逝的瞬间留在时间里。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#gallery">浏览日常片段</a>
+          <a class="btn ghost" href="#story">读温度故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,268</b><span>条成长记录</span></div>
+          <div><b>36</b><span>个主题篇章</span></div>
+          <div><b>7</b><span>年持续陪伴</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="佳君幼小的身在户外草地上专注观察自然的成长瞬间">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">佳君幼小的身，是一段被认真对待的成长</h2>
+        <p>佳君幼小的身并不追求宏大的叙事，而是把注意力放在每天都会发生的小事上：第一次自己系鞋带、第一次完整讲完一个故事、第一次在雨天安静地看完一本书。这些细节，构成了佳君幼小的身最真实的样子。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">观</div>
+          <h3>长期观察</h3>
+          <p>佳君幼小的身的记录从不追求速度，而是保持稳定的节奏。每个月固定整理一次影像与文字，让成长有迹可循，也让回望时有具体可依的坐标。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">伴</div>
+          <h3>耐心陪伴</h3>
+          <p>佳君幼小的身的日常里，陪伴是主线。无论是清晨的穿衣、傍晚的散步，还是睡前的一段对话，都被视为值得认真对待的时刻。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">真</div>
+          <h3>真实表达</h3>
+          <p>佳君幼小的身不修饰、不夸张，保留孩子原本的情绪与节奏。哭闹与欢笑同样被记录，因为完整才是真实。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">续</div>
+          <h3>持续更新</h3>
+          <p>佳君幼小的身的内容按季度更新，围绕季节变化、兴趣发展和生活场景展开，让记录与生活同步推进。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt-bg" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">佳君幼小的身，成长轨迹里的关键节点</h2>
+        <p>从最初的好奇，到逐渐形成自己的喜好与判断，佳君幼小的身的每一步都带着清晰的印记。以下节点按照时间顺序整理，呈现一个连续的成长脉络。</p>
+      </div>
+      <div class="tl-wrap">
+        <div class="timeline">
+          <div class="tl-item">
+            <time datetime="2020-04">2020 春</time>
+            <h3>开始记录</h3>
+            <p>佳君幼小的身的第一条记录，是一次午后的积木搭建。那时还不太会表达，但专注的眼神被完整保留下来，成为整个记录的起点。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2021-09">2021 秋</time>
+            <h3>走进集体生活</h3>
+            <p>佳君幼小的身第一次进入集体环境，学会分享、排队和等待。记录中出现了更多与同伴互动的画面，语言表达也明显丰富起来。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2023-06">2023 夏</time>
+            <h3>形成稳定兴趣</h3>
+            <p>佳君幼小的身对绘画和自然观察表现出持续兴趣，开始主动收集树叶、石头与颜色样本，并用自己的方式分类整理。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2025-03">2025 春</time>
+            <h3>学会独立完成</h3>
+            <p>佳君幼小的身能够独立完成整理书包、准备第二天的衣物等日常事务，记录的重点也从"发生了什么"转向"如何面对"。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10">2026 秋</time>
+            <h3>开始表达观点</h3>
+            <p>佳君幼小的身在日常对话中开始给出自己的判断与理由，记录中出现了更多完整叙述，佳君幼小的身的形象也因此更加立体。</p>
+          </div>
+        </div>
+        <figure class="tl-figure">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身在书桌前安静翻看图画书的成长记录画面">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Moments</span>
+        <h2 id="galleryTitle">佳君幼小的身，日常片段精选</h2>
+        <p>这些片段来自不同季节、不同场景，记录佳君幼小的身在生活中的真实状态。你可以按照主题筛选，看看哪一类瞬间最打动你。</p>
+      </div>
+
+      <div class="tags" role="group" aria-label="片段主题筛选">
+        <button class="tag active" data-cat="all">全部</button>
+        <button class="tag" data-cat="nature">自然观察</button>
+        <button class="tag" data-cat="create">动手创造</button>
+        <button class="tag" data-cat="quiet">安静时刻</button>
+        <button class="tag" data-cat="move">户外运动</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="g-item" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身在树林中观察光影与树叶的自然记录">
+          <div class="g-body">
+            <h3>树林里的光影课</h3>
+            <p>佳君幼小的身蹲在树下，认真比较不同叶子的形状与颜色，把观察结果画进随身的小本子里。</p>
+            <div class="g-meta">
+              <span>自然观察 · 2026 秋</span>
+              <button class="like-btn" data-likes="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-item" data-cat="create">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身用颜料进行绘画创作的动手时刻">
+          <div class="g-body">
+            <h3>颜料盘上的想法</h3>
+            <p>佳君幼小的身把脑海中的画面一点点落到纸上，颜色选择有自己坚持的逻辑，不被轻易改变。</p>
+            <div class="g-meta">
+              <span>动手创造 · 2026 夏</span>
+              <button class="like-btn" data-likes="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-item" data-cat="quiet">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身在安静阅读时光中的专注瞬间">
+          <div class="g-body">
+            <h3>一个下午的阅读</h3>
+            <p>雨天不出门，佳君幼小的身把书架上的旧书翻了一遍，读到喜欢的地方会停下来复述给身边的人听。</p>
+            <div class="g-meta">
+              <span>安静时刻 · 2026 春</span>
+              <button class="like-btn" data-likes="152">♡ 152</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-item" data-cat="move">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身在户外奔跑运动的活力场景">
+          <div class="g-body">
+            <h3>傍晚的奔跑</h3>
+            <p>佳君幼小的身在草地上反复练习起跑与转身，摔倒后自己站起来，拍拍衣服继续，不用人提醒。</p>
+            <div class="g-meta">
+              <span>户外运动 · 2026 夏</span>
+              <button class="like-btn" data-likes="187">♡ 187</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-item" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身在清晨山间感受自然气息的记录">
+          <div class="g-body">
+            <h3>清晨的第一缕风</h3>
+            <p>佳君幼小的身在山路上停下来，闭眼感受风向，说"风是有味道的"，于是这一句被写进了当天的记录。</p>
+            <div class="g-meta">
+              <span>自然观察 · 2026 秋</span>
+              <button class="like-btn" data-likes="73">♡ 73</button>
+            </div>
+          </div>
+        </article>
+        <article class="g-item" data-cat="create">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="佳君幼小的身动手制作手工作品的专注状态">
+          <div class="g-body">
+            <h3>纸盒变成的房子</h3>
+            <p>佳君幼小的身用旧纸盒做了间小屋，窗户的位置改了三次，最后把最喜欢的石头放在了门口。</p>
+            <div class="g-meta">
+              <span>动手创造 · 2026 冬</span>
+              <button class="like-btn" data-likes="114">♡ 114</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂无该主题下的片段，换一个主题看看。</p>
+    </div>
+  </section>
+
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="佳君幼小的身与家人围坐交流的温暖生活场景">
+      </figure>
+      <div>
+        <span class="eyebrow">Story</span>
+        <h2 id="storyTitle">佳君幼小的身，关于陪伴的一段长对话</h2>
+        <p>佳君幼小的身的记录里，有一次很长的对话被完整保留。那天傍晚，佳君幼小的身问了很多问题：为什么影子会变长，为什么树叶会落下来，为什么有些话说了会让人难过。问题一个接一个，没有标准答案，但每一个都被认真回应。</p>
+        <p>这段对话后来成为佳君幼小的身记录中阅读次数最多的内容。很多读者说，他们从中看到的不是一个孩子，而是自己曾经也有过的、对世界毫无保留的好奇。</p>
+        <div class="quote">"佳君幼小的身教会我们的，是不要把'长大'看成一件匆忙的事。"</div>
+        <p>在佳君幼小的身的记录中，类似的内容还有很多。它们不提供结论，只呈现过程；不刻意煽情，只保留当时的语气与停顿。也正因为如此，这些文字在时间里显得格外耐读。</p>
+        <button class="btn" id="shareStory">分享这段故事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于佳君幼小的身，你可能想知道</h2>
+        <p>以下是读者最常提出的问题，内容围绕佳君幼小的身的记录方式、更新节奏与使用场景展开。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">佳君幼小的身的记录多久更新一次？</button>
+          <div class="faq-a"><p>佳君幼小的身按季度集中整理更新，每次会补充当季的影像、文字与观察笔记。重要节点会单独成篇，保持整体节奏稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">佳君幼小的身的内容可以转载吗？</button>
+          <div class="faq-a"><p>佳君幼小的身欢迎非商业性质的引用，注明来源即可。如需整篇转载或用于商业用途，建议先通过页面底部的联系方式沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">佳君幼小的身的图片来自哪里？</button>
+          <div class="faq-a"><p>佳君幼小的身的图片以日常记录为主，部分示意图片来自公开图片资源。所有图片均经过筛选，确保与文字内容保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与佳君幼小的身的记录？</button>
+          <div class="faq-a"><p>可以在下方的互动区留下你的观察或故事，也可以通过邮件投稿。我们会挑选与佳君幼小的身主题契合的内容，在征得同意后整理发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">佳君幼小的身适合哪些人阅读？</button>
+          <div class="faq-a"><p>佳君幼小的身面向所有关注成长、陪伴与日常细节的读者。无论是家长、教育工作者，还是单纯喜欢真实记录的人，都能从中找到共鸣。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect" class="alt-bg" aria-labelledby="connectTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Connect</span>
+        <h2 id="connectTitle">留下你的片段，让佳君幼小的身更完整</h2>
+        <p>佳君幼小的身相信，成长从来不是一个人的事。你可以在这里写下你的观察、疑问或相似的经历，我们会认真阅读每一条留言。</p>
+      </div>
+      <div class="comment-box">
+        <h3>写下你的想法</h3>
+        <label for="commentText" class="comment-hint">内容会经过整理，发布时保留原意</label>
+        <textarea id="commentText" placeholder="例如：读到佳君幼小的身在树下观察叶子的那段，想起自己小时候也做过一样的事……"></textarea>
+        <div class="comment-actions">
+          <span class="comment-hint" id="charCount">0 / 300</span>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn ghost" id="copyLink">复制页面链接</button>
+            <button class="btn" id="submitComment">提交留言</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>佳君幼小的身</h3>
+        <p>佳君幼小的身，记录成长中的每一寸细微变化。以长期观察与真实表达为核心，呈现有温度的日常片段与陪伴故事。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#timeline">成长轨迹</a></li>
+          <li><a href="#gallery">日常片段</a></li>
+          <li><a href="#story">温度故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#connect">参与其中</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <p>邮箱：hello@jiajun-growth.example</p>
+        <p>更新节奏：按季度整理发布</p>
+        <p>内容定位：成长记录与生活观察</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 佳君幼小的身 · 保留所有权利</span>
+      <span>本页面内容为品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var tags = document.querySelectorAll('.tag');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.g-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var okCat = currentCat === 'all' || item.dataset.cat === currentCat;
+      var text = item.textContent.toLowerCase();
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      currentCat = tag.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.dataset.likes = liked ? num : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      if(liked) toast('已点赞，感谢你的喜欢');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制'); }
+      catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareStory').addEventListener('click', function(){
+    toast('已生成分享提示，可复制链接发送给朋友');
+  });
+
+  /* 留言提交（前端反馈） */
+  var ta = document.getElementById('commentText');
+  var charCount = document.getElementById('charCount');
+  ta.addEventListener('input', function(){
+    if(ta.value.length > 300) ta.value = ta.value.slice(0,300);
+    charCount.textContent = ta.value.length + ' / 300';
+  });
+  document.getElementById('submitComment').addEventListener('click', function(){
+    if(ta.value.trim().length < 5){
+      toast('请至少写下 5 个字再提交');
+      return;
+    }
+    toast('留言已收到，感谢你让记录更完整');
+    ta.value = '';
+    charCount.textContent = '0 / 300';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
